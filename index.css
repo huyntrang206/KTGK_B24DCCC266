@@ -1,0 +1,74 @@
+:root {
+  /* Base font and rendering */
+  --font-stack: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-family: var(--font-stack);
+  line-height: 1.5;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Color palette (light by default) */
+  --bg: #ffffff;
+  --text: #213547;
+  --muted: #6b7885;
+  --primary: #646cff; /* links / accents */
+  --primary-strong: #535bf2;
+  --card-bg: #ffffff;
+  --button-bg: #f9f9f9;
+}
+
+a {
+  font-weight: 500;
+  color: var(--primary);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--primary-strong);
+}
+
+body {
+  margin: 0;
+  /* keep normal document flow so app layout behaves as expected */
+  display: block;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--bg, #ffffff);
+  color: var(--text, #213547);
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
